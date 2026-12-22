@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自動化實戰知識庫</title>
+<meta name="description" content="工作自動化案例、腳本與教學整理">
+<style>
+  body{font-family:"Noto Sans TC",system-ui,sans-serif;margin:0;background:#f7f7f9;color:#1c1c22}
+  header{padding:2.5rem 1.25rem 1rem;max-width:960px;margin:auto}
+  h1{margin:0 0 .5rem;font-size:1.9rem}
+  .sub{color:#5a5a66;margin:0}
+  main{max-width:960px;margin:auto;padding:1.25rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
+  .card{background:#fff;border:1px solid #e4e4ea;border-radius:12px;padding:1rem}
+  .card h2{font-size:1.05rem;margin:.2rem 0 .5rem}
+  .card p{color:#44444e;font-size:.92rem;line-height:1.55;margin:.25rem 0}
+  .tag{display:inline-block;background:#eef0ff;color:#3b3f8f;border-radius:999px;padding:.1rem .55rem;font-size:.78rem;margin-right:.3rem}
+  .empty{color:#777;text-align:center;padding:3rem 0}
+  footer{max-width:960px;margin:auto;padding:1rem 1.25rem 2.5rem;color:#888;font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>自動化實戰知識庫</h1>
+  <p class="sub">工作自動化案例、腳本與教學整理 — 把重複工作交給流程，把時間留給判斷。</p>
+</header>
+<main>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="empty" hidden>內容整理中，敬請期待。</p>
+</main>
+<footer>Yan｜效率自動化工具箱</footer>
+<script>
+fetch('data/projects.json')
+  .then(r => r.json())
+  .then(items => {
+    const grid = document.getElementById('grid');
+    if (!items.length) { document.getElementById('empty').hidden = false; return; }
+    for (const p of items) {
+      const card = document.createElement('article');
+      card.className = 'card';
+      const tags = (p.tags || []).map(t => `<span class="tag">${t}</span>`).join('');
+      card.innerHTML = `${tags}<h2>${p.title || ''}</h2><p>${p.summary || ''}</p>` +
+        (p.url ? `<p><a href="${p.url}">查看詳情</a></p>` : '');
+      grid.appendChild(card);
+    }
+  })
+  .catch(() => { document.getElementById('empty').hidden = false; });
+</script>
+</body>
+</html>
