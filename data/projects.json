@@ -1,1 +1,126 @@
-[]
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "site_title": "個人工作自動化軍火庫",
+    "site_subtitle": "自用優先、可重複部署的日常工作自動化系統與工具腳本。免費公開痛點拆解、運作架構與踩坑紀錄；完整去敏化原始碼包與設定範本採分層獨立交付。",
+    "last_updated": "2026-12-24"
+  },
+  "projects": [
+    {
+      "id": "token-saving-scripts-kit",
+      "title": "日常重複作業本地化：四支省成本自動化腳本工具組",
+      "subtitle": "把建站、品管檢查、資料巡檢與影音前處理改回本機腳本執行",
+      "category": "scripts",
+      "category_label": "腳本工具組",
+      "type": "script",
+      "script_count": 4,
+      "tier": "paid",
+      "has_free_guide": true,
+      "status": "coming_soon",
+      "updated_at": "2026-12-24",
+      "time_saved": "每次重複建置與巡檢節省 70%+ 手動與呼叫成本",
+      "pain_point": "每次建站、驗收連結、抓資訊與檢查影片都靠人工或重跑對話，既耗時又容易漏檢。",
+      "summary": "整合 build_tools.mjs、qa_gate.sh、radar_fetch.py、video_prep.sh 四支可獨立執行的本機自動化腳本，標準化輸出與自動阻擋錯誤。",
+      "stack": ["Node.js", "Bash", "Python 3", "FFmpeg"],
+      "tags": ["本機腳本", "QA自動化", "RSS爬蟲", "影音前檢"],
+      "content_path": "./content/token-saving-scripts-kit.md",
+      "free_highlights": [
+        "四支腳本的分工邊界與輸入輸出設計邏輯",
+        "如何把重複驗證流程從人工檢查轉成自動 FAIL 閘門",
+        "實戰踩坑：外部論壇 403 處理、canonical 殘留與無音軌偵測"
+      ],
+      "paid_deliverables": [
+        "去敏化四支完整原始碼（build_tools.mjs / qa_gate.sh / radar_fetch.py / video_prep.sh）",
+        "JSON Schema 與設定檔範本（.env.example / config.example.json）",
+        "3 步驟本機啟動與驗收測試指令說明"
+      ],
+      "external_url": ""
+    },
+    {
+      "id": "gmail-to-discord-webhook-bridge",
+      "title": "Gmail 至 Discord Webhook 零成本即時推播橋接",
+      "subtitle": "免架伺服器，用 Google Apps Script 把指定標籤信件自動送進 Discord 頻道",
+      "category": "integrations",
+      "category_label": "跨平台串接",
+      "type": "system",
+      "script_count": 1,
+      "tier": "paid",
+      "has_free_guide": true,
+      "status": "coming_soon",
+      "updated_at": "2026-12-24",
+      "time_saved": "免 24/7 主機費，關鍵通知 1–5 分鐘內自動進群",
+      "pain_point": "重要回報與系統通知散落在信箱，忘記開信就會漏看，但買雲端主機或付費串接工具又不划算。",
+      "summary": "以 Google Apps Script 定時掃描指定 Gmail 標籤，過濾重複訊息並自動分段推播至 Discord Webhook，實現零主機費的穩定訊息橋接。",
+      "stack": ["Google Apps Script", "Gmail", "Discord Webhook"],
+      "tags": ["零伺服器", "自動通知", "訊息橋接"],
+      "content_path": "./content/gmail-to-discord-webhook-bridge.md",
+      "free_highlights": [
+        "Gmail 標籤篩選規則與防重複推播狀態設計",
+        "超過 Discord 2,000 字元上限的分段切分原則",
+        "Apps Script 觸發器配額限制與錯誤重試踩坑紀錄"
+      ],
+      "paid_deliverables": [
+        "去敏化完整 Apps Script 程式碼（含分段、去重與錯誤告警）",
+        "PropertiesService 參數設定範本（不含任何真實 Webhook URL）",
+        "3 步驟部署與觸發器設定圖文檢核表"
+      ],
+      "external_url": ""
+    },
+    {
+      "id": "micro-tool-site-factory",
+      "title": "靜態微型工具站自動化工廠流程（計算機模板實戰）",
+      "subtitle": "從資料表自動批次產出 30+ 獨立工具頁、Sitemap 與結構化標記",
+      "category": "web-factory",
+      "category_label": "靜態工具站",
+      "type": "system",
+      "script_count": 2,
+      "tier": "paid",
+      "has_free_guide": true,
+      "status": "coming_soon",
+      "updated_at": "2026-12-24",
+      "time_saved": "單套模板可將 30 頁靜態工具站建置時間壓縮至分鐘級",
+      "pain_point": "手動複製貼上製作多頁計算機或查詢工具，改一個欄位就要重改數十頁，且極易漏掉 SEO 標籤與 Sitemap。",
+      "summary": "以單一 JSON 資料來源驅動靜態頁生成器，自動產出多頁計算機、JSON-LD 結構化資料與 Sitemap，並串接免費靜態託管零成本上線。",
+      "stack": ["Static HTML", "JSON Schema", "Node.js", "Cloudflare Pages"],
+      "tags": ["批次建站", "計算機模板", "零伺服器託管", "SEO結構化"],
+      "content_path": "./content/micro-tool-site-factory.md",
+      "free_highlights": [
+        "資料驅動建站的目錄結構與欄位設計",
+        "上線前必查的 6 項自動化品質閘門（斷鏈、canonical、sitemap）",
+        "免費靜態託管與自訂子網域部署流程"
+      ],
+      "paid_deliverables": [
+        "去敏化計算機工具站完整模板與批次建置腳本",
+        "資料集 JSON 範本與欄位驗證規則檔",
+        "3 步驟本機預覽、驗證與部署上線手冊"
+      ],
+      "external_url": ""
+    },
+    {
+      "id": "multi-node-task-orchestration",
+      "title": "多節點工作自動化派工與驗收工作流架構拆解",
+      "subtitle": "把任務拆解、一審預檢、終審放行與版本正本管理制度化",
+      "category": "workflows",
+      "category_label": "協作工作流",
+      "type": "system",
+      "script_count": 0,
+      "tier": "free",
+      "has_free_guide": true,
+      "status": "ready",
+      "updated_at": "2026-12-24",
+      "time_saved": "大幅降低跨工具交接遺漏與重工成本",
+      "pain_point": "同時推進多個副業或自動化專案時，進度分散在不同對話與文件裡，沒有統一正本與驗收標準容易失控。",
+      "summary": "公開一套以「單一派工板正本＋決策記憶層＋雙層驗收閘門」為核心的自動化協作工作流，適合一人團隊或微型協作小組直接套用。",
+      "stack": ["Google Drive", "GitHub Pages", "Markdown", "SOP"],
+      "tags": ["派工板", "驗收流程", "一人團隊", "SOP"],
+      "content_path": "./content/multi-node-task-orchestration.md",
+      "free_highlights": [
+        "任務狀態機設計：待認領 → 執行中 → 待驗收 → 已結案",
+        "安全紅線與公開儲存庫去敏化檢查清單",
+        "額度交接與異常停損的標準化回報格式"
+      ],
+      "paid_deliverables": [],
+      "external_url": ""
+    }
+  ]
+}
