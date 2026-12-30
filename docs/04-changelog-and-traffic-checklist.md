@@ -2,6 +2,10 @@
 
 ## 1. 更新日誌（Changelog）
 
+### v0.1.1（2026-12-30）
+- P0 修正：拆解文狀態行更新為已公開、免費項目按鈕改為可點連結（開啟閱讀彈窗）、`last_updated` 更新機制落實（每次內容異動同步更新日期）。
+- 門面補齊：canonical、OG 標籤、favicon、sitemap.xml、robots.txt。
+
 ### v0.1.0（2026-12-24）
 - 完成第一版純靜態前端 `index.html`（含實戰儀表板、關鍵字即時搜尋、分類／分層篩選、`localStorage` 閱讀進度、內建 Markdown 拆解閱讀彈窗）。
 - 建立 `data/projects.json` 標準欄位結構與 P1 首發 4 個項目初稿。

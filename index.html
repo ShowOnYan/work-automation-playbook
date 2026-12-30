@@ -4,6 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>工作自動化實戰知識庫｜個人工作自動化軍火庫</title>
+  <link rel="canonical" href="https://showonyan.github.io/work-automation-playbook/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="工作自動化實戰知識庫｜個人工作自動化軍火庫" />
+  <meta property="og:description" content="自用優先、可複製落地的個人工作自動化實戰筆記與工具原始碼庫。收錄腳本工具組、跨平台串接、靜態工具站自動化工廠與派工流程拆解。" />
+  <meta property="og:url" content="https://showonyan.github.io/work-automation-playbook/" />
+  <meta name="twitter:card" content="summary" />
   <meta name="description" content="自用優先、可複製落地的個人工作自動化實戰筆記與工具原始碼庫。收錄腳本工具組、跨平台串接、靜態工具站自動化工廠與派工流程拆解。" />
   <style>
     :root {
@@ -792,7 +799,9 @@
 
             const paidAction = p.external_url
               ? `<a class="btn btn-primary" href="${escapeHtml(p.external_url)}" target="_blank" rel="noopener noreferrer">取得原始碼包</a>`
-              : `<button class="btn btn-disabled" type="button" disabled>${p.tier === "paid" ? "原始碼包籌備中" : "免費開放閱讀"}</button>`;
+              : p.tier === "paid"
+                ? `<button class="btn btn-disabled" type="button" disabled>原始碼包籌備中</button>`
+                : `<a class="btn btn-primary" href="#" data-open-id="${escapeHtml(p.id)}">免費開放閱讀</a>`;
 
             const tagsHtml = (p.stack || [])
               .slice(0, 4)
@@ -832,7 +841,7 @@
         });
 
         els.projectGrid.querySelectorAll("[data-open-id]").forEach((btn) => {
-          btn.addEventListener("click", () => openModal(btn.dataset.openId));
+          btn.addEventListener("click", (e) => { e.preventDefault(); openModal(btn.dataset.openId); });
         });
       }
 

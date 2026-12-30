@@ -3,7 +3,7 @@
     "schema_version": "1.0.0",
     "site_title": "個人工作自動化軍火庫",
     "site_subtitle": "自用優先、可重複部署的日常工作自動化系統與工具腳本。免費公開痛點拆解、運作架構與踩坑紀錄；完整去敏化原始碼包與設定範本採分層獨立交付。",
-    "last_updated": "2026-12-24"
+    "last_updated": "2026-12-30"
   },
   "projects": [
     {
@@ -17,7 +17,7 @@
       "tier": "paid",
       "has_free_guide": true,
       "status": "coming_soon",
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-30",
       "time_saved": "每次重複建置與巡檢節省 70%+ 手動與呼叫成本",
       "pain_point": "每次建站、驗收連結、抓資訊與檢查影片都靠人工或重跑對話，既耗時又容易漏檢。",
       "summary": "整合 build_tools.mjs、qa_gate.sh、radar_fetch.py、video_prep.sh 四支可獨立執行的本機自動化腳本，標準化輸出與自動阻擋錯誤。",
@@ -47,7 +47,7 @@
       "tier": "paid",
       "has_free_guide": true,
       "status": "coming_soon",
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-30",
       "time_saved": "免 24/7 主機費，關鍵通知 1–5 分鐘內自動進群",
       "pain_point": "重要回報與系統通知散落在信箱，忘記開信就會漏看，但買雲端主機或付費串接工具又不划算。",
       "summary": "以 Google Apps Script 定時掃描指定 Gmail 標籤，過濾重複訊息並自動分段推播至 Discord Webhook，實現零主機費的穩定訊息橋接。",
@@ -77,7 +77,7 @@
       "tier": "paid",
       "has_free_guide": true,
       "status": "coming_soon",
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-30",
       "time_saved": "單套模板可將 30 頁靜態工具站建置時間壓縮至分鐘級",
       "pain_point": "手動複製貼上製作多頁計算機或查詢工具，改一個欄位就要重改數十頁，且極易漏掉 SEO 標籤與 Sitemap。",
       "summary": "以單一 JSON 資料來源驅動靜態頁生成器，自動產出多頁計算機、JSON-LD 結構化資料與 Sitemap，並串接免費靜態託管零成本上線。",
@@ -107,7 +107,7 @@
       "tier": "free",
       "has_free_guide": true,
       "status": "ready",
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-30",
       "time_saved": "大幅降低跨工具交接遺漏與重工成本",
       "pain_point": "同時推進多個副業或自動化專案時，進度分散在不同對話與文件裡，沒有統一正本與驗收標準容易失控。",
       "summary": "公開一套以「單一派工板正本＋決策記憶層＋雙層驗收閘門」為核心的自動化協作工作流，適合一人團隊或微型協作小組直接套用。",
