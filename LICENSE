@@ -1,0 +1,21 @@
+授權條款（License）
+
+本儲存庫採雙授權：
+
+一、免費內容（CC BY 4.0）
+content/ 目錄下的免費架構拆解文，以及 docs/ 目錄下的公開文件，
+採 Creative Commons 姓名標示 4.0 國際授權（CC BY 4.0）：
+您可以自由分享、改作，惟須標示原作者「脩昂的工作自動化筆記」
+並附上原始連結 https://showonyan.github.io/work-automation-playbook/
+授權全文：https://creativecommons.org/licenses/by/4.0/deed.zh-hant
+
+二、付費原始碼包（保留全部權利）
+透過 Portaly 等通路販售的付費原始碼包（推播橋接、腳本工具組、
+靜態工具站工廠及其合購包）不在上述授權範圍內，保留全部權利。
+購買者僅取得個人／組織內部使用權，不得轉售、散布或公開原始碼。
+
+三、網站程式碼
+index.html 等本站前端程式碼僅供瀏覽與學習參考，保留全部權利；
+如需引用請先取得作者同意。
+
+Copyright (c) 2026 脩昂的工作自動化筆記 (ShowOnYan)
